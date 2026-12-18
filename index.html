@@ -1,0 +1,596 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SD Eco-Friendly Enterprise — B2B Wholesale Quote (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="4600d354f14dcd14===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D49B2A',
+        'on-accent': '#191C19',
+        'success': '#256D00',
+        'on-success': '#FFFFFF',
+        'light-primary': '#00361A',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1B4D2E',
+        'light-on-primary-container': '#89BD95',
+        'light-secondary': '#256D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#9EF675',
+        'light-on-secondary-container': '#277100',
+        'light-tertiary': '#3E2900',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#5B3E00',
+        'light-on-tertiary-container': '#E1A635',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F9FAF5',
+        'light-on-background': '#191C19',
+        'light-surface': '#F9FAF5',
+        'light-surface-dim': '#D9DBD6',
+        'light-surface-bright': '#F9FAF5',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4EF',
+        'light-surface-container': '#EDEEE9',
+        'light-surface-container-high': '#E7E9E4',
+        'light-surface-container-highest': '#E1E3DE',
+        'light-on-surface': '#191C19',
+        'light-surface-variant': '#DDE5DB',
+        'light-on-surface-variant': '#414942',
+        'light-outline': '#717971',
+        'light-outline-variant': '#C1C9BF',
+        'light-inverse-surface': '#2E312E',
+        'light-inverse-on-surface': '#F0F1EC',
+        'light-inverse-primary': '#9ED3AA',
+        'dark-primary': '#9ED3AA',
+        'dark-on-primary': '#01391C',
+        'dark-primary-container': '#1B4D2E',
+        'dark-on-primary-container': '#89BD95',
+        'dark-secondary': '#86DB5F',
+        'dark-on-secondary': '#0F3900',
+        'dark-secondary-container': '#2C7D01',
+        'dark-on-secondary-container': '#CAFFAD',
+        'dark-tertiary': '#FABC4A',
+        'dark-on-tertiary': '#422C00',
+        'dark-tertiary-container': '#5B3E00',
+        'dark-on-tertiary-container': '#E1A635',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E1E3DE',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#373A37',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#191C19',
+        'dark-surface-container': '#1D201D',
+        'dark-surface-container-high': '#282B28',
+        'dark-surface-container-highest': '#333532',
+        'dark-on-surface': '#E1E3DE',
+        'dark-surface-variant': '#414942',
+        'dark-on-surface-variant': '#C1C9BF',
+        'dark-outline': '#8B938A',
+        'dark-outline-variant': '#414942',
+        'dark-inverse-surface': '#E1E3DE',
+        'dark-inverse-on-surface': '#2E312E',
+        'dark-inverse-primary': '#376847',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Outfit"', 'sans-serif'],
+        'headline': ['"Outfit"', 'sans-serif'],
+        'title': ['"Source Sans 3"', 'sans-serif'],
+        'body': ['"Source Sans 3"', 'sans-serif'],
+        'label': ['"Source Sans 3"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&amp;family=Source+Sans+3:wght@400;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] flex flex-col" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Mobile Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant/70">
+      <div class="px-gutter-md py-3 flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAPPonsaEknEiX-VVle3Gx2huNQ92cx_akx8Jr-nHR9VULV7he9nFberuHDbDj7Uu-UADXk4qs6x7PtSvpe_5zZl0yjNZbciCzPY-em9_0npJyH3iFLS8hdFvx5SmqpNfo57OM7sZPYGzvUdX99Dx0_GqLxmNiFPe0uhMaS5LIdV-SXpsaXYu_QVmpHC0F9B_dW1u-dOOmQ2TbmF9lmkTbUDeNUUEN7471hAz37kjlBTQtyFFmYFA" alt="SD Eco-Friendly Enterprise emblem" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant bg-light-surface-container-lowest shrink-0" data-stitch-original-src="75e159f5552fe174===../../images/sd_logo_clean.jpg">
+          <div class="flex flex-col min-w-0">
+            <span class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">SD Eco-Friendly</span>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">MSME · ZED Certified</span>
+          </div>
+        </div>
+
+        <a href="#mobile-quote-form" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-3.5 py-2 rounded-full bg-light-surface-container-lowest text-light-primary border border-light-outline-variant shrink-0">
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Get Quote</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl pb-gutter-xl">
+      <!-- Hero Section -->
+      <section class="px-gutter-md pt-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex flex-wrap items-center gap-gutter-xs">
+          <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-surface-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-[14px] text-light-primary" aria-hidden="true">verified</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">ZED Certified</span>
+          </span>
+          <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-success text-on-success">
+            <span class="material-symbols-outlined text-[14px]" aria-hidden="true">eco</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">100% Compostable</span>
+          </span>
+        </div>
+
+        <h1 class="font-headline text-display-lg-mobile text-light-on-surface text-balance" data-design-text-token="display-lg-mobile">
+          Serve Sustainably with SD Eco-friendly Enterprise
+        </h1>
+
+        <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Upgrade your dining experience with premium Areca Leaf Plates — strong, stylish, and 100% natural.
+        </p>
+
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6q4Rck8bzo-2QqoZ1tadIpmTdVRCHF3ROYlYkVwBGGzIBt93UHpt715R-CvkpEc6PHzuCkhB27O2UTf5UYWDJfUiephZiblzNp4rj8bcjVzWyNKKekeENdq7tK_zyzXvW_BMs3QkNY3_P78OgTVRU7lswjIhTAudP0NnxRDfIR1-1YkPxR9S86BUWwvTxOj_QGKlRUEakZsId6Vznhv-FUuomDiIf7_ZlaGzM-xxfRsZ649MsZ32nfZc1BpU" alt="Stacked biodegradable areca palm leaf dinner plates and bowls" class="w-full h-44 object-cover" data-stitch-original-src="a136a08aff6cb88c===../../images/hero_areca_tableware.jpg">
+        </div>
+
+        <!-- Available Sizes Strip -->
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Available Sizes</span>
+          <div class="grid grid-cols-3 gap-gutter-xs">
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant/80 p-2.5 flex flex-col gap-0.5">
+              <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">12 in</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Full meals &amp; events</span>
+            </div>
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant/80 p-2.5 flex flex-col gap-0.5">
+              <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">10 in</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Lunch &amp; dinners</span>
+            </div>
+            <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant/80 p-2.5 flex flex-col gap-0.5">
+              <span class="font-mono text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">6 in</span>
+              <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Snacks &amp; desserts</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile B2B Quote Request Card -->
+      <section id="mobile-quote-form" class="px-gutter-md">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Request Wholesale Quote</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+                Manufacturer-direct proforma quote in 4 hours.
+              </p>
+            </div>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-light-primary/10 text-light-primary border border-light-primary/20 tabular-nums shrink-0">
+              <span id="mobile-sku-count" class="font-label text-label-sm" data-design-text-token="label-sm">1</span>
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">SKU</span>
+            </span>
+          </div>
+
+          <!-- Quick-Select Chips -->
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Sizes &amp; products needed</span>
+            <div class="flex flex-wrap gap-gutter-sm">
+              <button type="button" data-sku="12-inch Plates" aria-pressed="true" class="mobile-sku-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm">
+                <span data-design-text-token="label-sm">12&#34; Full Meals</span>
+              </button>
+              <button type="button" data-sku="10-inch Plates" aria-pressed="false" class="mobile-sku-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                <span data-design-text-token="label-sm">10&#34; Lunch &amp; Dinner</span>
+              </button>
+              <button type="button" data-sku="6-inch Plates" aria-pressed="false" class="mobile-sku-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                <span data-design-text-token="label-sm">6&#34; Snacks</span>
+              </button>
+              <button type="button" data-sku="Sample Kit" aria-pressed="false" class="mobile-sku-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm">
+                <span data-design-text-token="label-sm">Sample Kit</span>
+              </button>
+            </div>
+          </div>
+
+          <form id="mobile-lead-form" class="flex flex-col gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Business / Company name</span>
+              <input id="mobile-company-input" type="text" required placeholder="e.g., GreenLeaf Catering" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label data-component-id="select-native" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Buyer type</span>
+              <select id="mobile-buyer-type" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                <option value="Catering &amp; Events" data-design-text-token="body-md">Catering &amp; Events</option>
+                <option value="Hotel / Restaurant" data-design-text-token="body-md">Hotel / Restaurant Chain</option>
+                <option value="Wholesale Distributor" data-design-text-token="body-md">Wholesale Distributor</option>
+                <option value="Export Buyer" data-design-text-token="body-md">Export / International</option>
+              </select>
+            </label>
+
+            <label data-component-id="select-native-volume" data-component-type="select" data-component-variant="native" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Monthly volume</span>
+              <select id="mobile-monthly-volume" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                <option value="1,000 – 5,000 pcs" data-design-text-token="body-md">1,000 – 5,000 pcs</option>
+                <option value="5,000 – 25,000 pcs" selected data-design-text-token="body-md">5,000 – 25,000 pcs</option>
+                <option value="25,000+ pcs" data-design-text-token="body-md">25,000+ pcs / Container</option>
+              </select>
+            </label>
+
+            <label data-component-id="input-field-phone" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Phone / WhatsApp</span>
+              <input id="mobile-phone-input" type="tel" inputmode="tel" required placeholder="+91 98XXX XXXXX" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+            </label>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Work email</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-[18px] text-light-on-surface-variant pointer-events-none">mail</span>
+                <input id="mobile-email-input" type="email" required placeholder="procurement@company.com" inputmode="email" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              </div>
+            </label>
+
+            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Request Wholesale Quote</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+            </button>
+          </form>
+
+          <div id="mobile-confirmation" hidden class="rounded-lg bg-light-surface-container-low border border-light-secondary/40 p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-success text-on-success shrink-0">
+                <span class="material-symbols-outlined text-[18px]" aria-hidden="true">check</span>
+              </span>
+              <h3 id="mobile-confirmation-title" class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Inquiry Logged</h3>
+            </div>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              We will send your proforma quote and sample dispatch options within 4 business hours.
+            </p>
+            <button id="mobile-new-inquiry" type="button" class="self-start font-label text-label-sm text-light-primary underline">
+              Start another inquiry
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile Bulk Order Calculator -->
+      <section id="mobile-calculator" class="px-gutter-md">
+        <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Bulk Order Calculator</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Estimate carton count &amp; wholesale pricing.
+            </p>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Plate size</span>
+            <div class="grid grid-cols-3 gap-gutter-xs">
+              <button type="button" data-mcalc-size="12" aria-pressed="true" class="mcalc-size-btn py-2 px-2 rounded-md bg-light-primary text-light-on-primary font-mono text-label-sm">12 inch</button>
+              <button type="button" data-mcalc-size="10" aria-pressed="false" class="mcalc-size-btn py-2 px-2 rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-label-sm">10 inch</button>
+              <button type="button" data-mcalc-size="6" aria-pressed="false" class="mcalc-size-btn py-2 px-2 rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-label-sm">6 inch</button>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-gutter-xs">
+            <label for="mcalc-qty-input" class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Quantity (plates)</label>
+            <div class="flex items-center gap-gutter-xs">
+              <button type="button" id="mcalc-qty-minus" aria-label="Decrease quantity" class="w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-low font-mono text-title-md shrink-0">−</button>
+              <input id="mcalc-qty-input" type="number" min="1000" step="500" value="5000" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-3 py-2 font-mono text-title-md text-center tabular-nums">
+              <button type="button" id="mcalc-qty-plus" aria-label="Increase quantity" class="w-10 h-10 rounded-md border border-light-outline-variant bg-light-surface-container-low font-mono text-title-md shrink-0">+</button>
+            </div>
+            <div class="grid grid-cols-4 gap-gutter-xs pt-1">
+              <button type="button" data-mcalc-qty="1000" class="mcalc-qty-preset py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm tabular-nums">1k</button>
+              <button type="button" data-mcalc-qty="5000" class="mcalc-qty-preset py-1 rounded-full bg-light-primary/10 border border-light-primary/30 text-light-primary font-mono text-label-sm tabular-nums">5k</button>
+              <button type="button" data-mcalc-qty="10000" class="mcalc-qty-preset py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm tabular-nums">10k</button>
+              <button type="button" data-mcalc-qty="25000" class="mcalc-qty-preset py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm tabular-nums">25k</button>
+            </div>
+          </div>
+
+          <div class="rounded-md bg-light-surface-container-low border border-light-outline-variant p-3 flex items-center justify-between">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Est. total (<span id="mcalc-cartons" class="tabular-nums">10 cartons</span>)</span>
+              <span id="mcalc-total-price" class="font-mono text-headline-sm text-light-primary tabular-nums" data-design-text-token="headline-sm">₹34,500</span>
+            </div>
+            <span id="mcalc-unit-price" class="font-mono text-label-sm text-light-secondary tabular-nums" data-design-text-token="label-sm">₹6.90 / pc</span>
+          </div>
+
+          <button id="mapply-calc-btn" type="button" class="w-full py-3 rounded-full bg-light-surface-variant text-light-on-surface hover:bg-light-primary hover:text-light-on-primary font-label text-label-lg transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Apply Estimate to Quote Form</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Mobile Catalog Preview -->
+      <section class="px-gutter-md flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Wholesale Product Lines</h2>
+
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBhkbZ3SupnFv1MyKdbSdzWtOOHAmKaWFaHnwMFN5jD0ylHts5hsZcW-7fbrmPf6b4M9FpIdQQ-npIdZXei7vFy_v8li3mYFLZew_UM9NV34iDw8a6zeJ_lvgPGnhDL83Ra_Ux7GDMBX7o0JmBLHUbqaqW4TBA-Zxm-q9OFqsMJz7NwjMIhBmiU40p3uNqNrchatXnAv4RCSmfoRy4LSh7_1b9e_A_aA77qMGuFz-_sj4yhn_ZvgnOVqK52pGs" alt="10-inch round areca palm leaf plates" class="w-full h-40 object-cover rounded-md bg-light-surface-container-low" data-stitch-original-src="058ecdf09d31299d===../../images/product_round_plates.jpg">
+          <header class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">10&#34; &amp; 12&#34; Round Plates</h3>
+            <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">MOQ: 1,000 pcs · 25 pcs/pack</p>
+          </header>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant/60 flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Ready stock</span>
+            <button type="button" data-madd-sku="10-inch Plates" class="m-add-sku-btn inline-flex items-center gap-1 px-gutter-md py-2 rounded-full bg-light-surface-variant text-light-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">Add to Quote</span>
+            </button>
+          </footer>
+        </article>
+
+        <article data-component-id="card-action-2" data-component-type="card" data-component-variant="action" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDFUZroAKMzh8_6K3JdEs7H4t6FbDp4_uaDViU__adcV2v7TQXoZnySGO6BvjQrGvixigrbfk0bhjMBbPllmjNBEveWu4zFrFZPtZZzfpGeool9ugHKO1w8zkQPf-jYFxe6F23_WLD6bJNVH9jJ2qExZ2UKTpKYzWH5orknV4R4-M2h1xjvuVAoChcbAlTBgOeuOg0q5314-dYtC108JOOPrQSj_-TYUxmMw5QE3k3tzyOYOCsDMIjq-CipNQ" alt="Areca palm leaf bowls and compartment trays" class="w-full h-40 object-cover rounded-md bg-light-surface-container-low" data-stitch-original-src="27a2545c2a82a48d===../../images/product_bowls_trays.jpg">
+          <header class="flex flex-col gap-gutter-xs">
+            <h3 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Bowls &amp; 4-Comp Trays</h3>
+            <p class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">MOQ: 500 pcs · 20 pcs/pack</p>
+          </header>
+          <footer class="pt-gutter-sm border-t border-light-outline-variant/60 flex items-center justify-between">
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">Export-grade packing</span>
+            <button type="button" data-madd-sku="Sample Kit" class="m-add-sku-btn inline-flex items-center gap-1 px-gutter-md py-2 rounded-full bg-light-surface-variant text-light-on-surface font-label text-label-sm">
+              <span data-design-text-token="label-sm">Add Sample Kit</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Why Choose Us? -->
+      <section class="px-gutter-md">
+        <div class="rounded-xl bg-light-primary-container text-light-on-primary p-gutter-md flex flex-col gap-gutter-sm">
+          <h2 class="font-headline text-headline-sm text-light-on-primary" data-design-text-token="headline-sm">Why Choose Us?</h2>
+          <ul class="flex flex-col gap-gutter-xs">
+            <li class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary-container" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">100% eco-friendly &amp; biodegradable</span>
+            </li>
+            <li class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary-container" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">Chemical-free &amp; food-safe</span>
+            </li>
+            <li class="flex items-center gap-gutter-xs">
+              <span class="material-symbols-outlined text-[16px] text-light-secondary-container" aria-hidden="true">check_circle</span>
+              <span class="font-body text-body-md text-light-on-primary" data-design-text-token="body-md">Sturdy, elegant, and compostable</span>
+            </li>
+          </ul>
+          <span class="pt-gutter-xs border-t border-light-on-primary/15 font-label text-label-sm text-light-secondary-container" data-design-text-token="label-sm">
+            Manufacturer: SD Eco-friendly Enterprise
+          </span>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-light-outline-variant/70 bg-light-surface-container-low px-gutter-md py-gutter-md flex flex-col gap-gutter-xs text-center">
+      <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Manufacturer: SD Eco-friendly Enterprise · Make in India</span>
+      <span class="font-mono text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">@msme_sdecofriendly</span>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const selected = new Set(['12-inch Plates']);
+      const countEl = document.getElementById('mobile-sku-count');
+      const chips = document.querySelectorAll('.mobile-sku-chip');
+      const form = document.getElementById('mobile-lead-form');
+      const conf = document.getElementById('mobile-confirmation');
+      const addBtns = document.querySelectorAll('.m-add-sku-btn');
+
+      const RATES = {
+        '12': { base: 7.50, mid: 6.90, bulk: 6.20, container: 5.80, sku: '12-inch Plates' },
+        '10': { base: 5.50, mid: 5.00, bulk: 4.50, container: 4.20, sku: '10-inch Plates' },
+        '6':  { base: 3.20, mid: 2.90, bulk: 2.60, container: 2.40, sku: '6-inch Plates' }
+      };
+      let mSize = '12';
+      const mSizeBtns = document.querySelectorAll('.mcalc-size-btn');
+      const mQtyInput = document.getElementById('mcalc-qty-input');
+      const mQtyMinus = document.getElementById('mcalc-qty-minus');
+      const mQtyPlus = document.getElementById('mcalc-qty-plus');
+      const mPresets = document.querySelectorAll('.mcalc-qty-preset');
+      const mCartonsEl = document.getElementById('mcalc-cartons');
+      const mTotalEl = document.getElementById('mcalc-total-price');
+      const mUnitEl = document.getElementById('mcalc-unit-price');
+      const mApplyBtn = document.getElementById('mapply-calc-btn');
+
+      function syncChips() {
+        chips.forEach((chip) => {
+          const sku = chip.getAttribute('data-sku');
+          const active = selected.has(sku);
+          chip.setAttribute('aria-pressed', active ? 'true' : 'false');
+          chip.className = active
+            ? 'mobile-sku-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-sm'
+            : 'mobile-sku-chip inline-flex items-center gap-1 px-3 py-1.5 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-label text-label-sm';
+        });
+        if (countEl) countEl.textContent = String(selected.size);
+      }
+
+      function updateMobileCalc() {
+        const qty = Math.max(1000, parseInt(mQtyInput.value, 10) || 1000);
+        const r = RATES[mSize];
+        let unit = r.base;
+        if (qty >= 25000) unit = r.container;
+        else if (qty >= 10000) unit = r.bulk;
+        else if (qty >= 5000) unit = r.mid;
+        const total = Math.round(unit * qty);
+        const cartons = Math.ceil(qty / 500);
+        mCartonsEl.textContent = cartons.toLocaleString('en-IN') + ' cartons';
+        mTotalEl.textContent = '₹' + total.toLocaleString('en-IN');
+        mUnitEl.textContent = '₹' + unit.toFixed(2) + ' / pc';
+
+        mPresets.forEach((p) => {
+          const pq = parseInt(p.getAttribute('data-mcalc-qty'), 10);
+          p.className = pq === qty
+            ? 'mcalc-qty-preset py-1 rounded-full bg-light-primary/10 border border-light-primary/30 text-light-primary font-mono text-label-sm tabular-nums'
+            : 'mcalc-qty-preset py-1 rounded-full bg-light-surface-container-low border border-light-outline-variant font-mono text-label-sm tabular-nums';
+        });
+      }
+
+      mSizeBtns.forEach((b) => {
+        b.addEventListener('click', () => {
+          mSize = b.getAttribute('data-mcalc-size');
+          mSizeBtns.forEach((btn) => {
+            const active = btn === b;
+            btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+            btn.className = active
+              ? 'mcalc-size-btn py-2 px-2 rounded-md bg-light-primary text-light-on-primary font-mono text-label-sm'
+              : 'mcalc-size-btn py-2 px-2 rounded-md bg-light-surface-container-low text-light-on-surface border border-light-outline-variant font-mono text-label-sm';
+          });
+          updateMobileCalc();
+        });
+      });
+
+      if (mQtyInput) mQtyInput.addEventListener('input', updateMobileCalc);
+      if (mQtyInput) mQtyInput.addEventListener('change', () => {
+        const qty = Math.max(1000, Math.round((parseInt(mQtyInput.value, 10) || 1000) / 500) * 500);
+        mQtyInput.value = String(qty);
+        updateMobileCalc();
+      });
+      if (mQtyMinus) mQtyMinus.addEventListener('click', () => {
+        mQtyInput.value = Math.max(1000, (parseInt(mQtyInput.value, 10) || 1000) - 500);
+        updateMobileCalc();
+      });
+      if (mQtyPlus) mQtyPlus.addEventListener('click', () => {
+        mQtyInput.value = (parseInt(mQtyInput.value, 10) || 1000) + 500;
+        updateMobileCalc();
+      });
+      mPresets.forEach((p) => {
+        p.addEventListener('click', () => {
+          mQtyInput.value = p.getAttribute('data-mcalc-qty');
+          updateMobileCalc();
+        });
+      });
+
+      if (mApplyBtn) {
+        mApplyBtn.addEventListener('click', () => {
+          selected.add(RATES[mSize].sku);
+          syncChips();
+          document.getElementById('mobile-quote-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      }
+
+      addBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selected.add(btn.getAttribute('data-madd-sku'));
+          syncChips();
+          document.getElementById('mobile-quote-form').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
+      });
+
+      chips.forEach((chip) => {
+        chip.addEventListener('click', () => {
+          const sku = chip.getAttribute('data-sku');
+          if (selected.has(sku) && selected.size > 1) {
+            selected.delete(sku);
+          } else {
+            selected.add(sku);
+          }
+          syncChips();
+        });
+      });
+
+      if (form) {
+        form.addEventListener('submit', (e) => {
+          e.preventDefault();
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+          const inquiryId = 'SD-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000));
+          const inquiry = {
+            id: inquiryId,
+            company: document.getElementById('mobile-company-input').value.trim(),
+            buyerType: document.getElementById('mobile-buyer-type').value,
+            monthlyVolume: document.getElementById('mobile-monthly-volume').value,
+            phone: document.getElementById('mobile-phone-input').value.trim(),
+            email: document.getElementById('mobile-email-input').value.trim(),
+            skus: Array.from(selected),
+            calculator: {
+              size: mSize,
+              quantity: parseInt(mQtyInput.value, 10) || 1000,
+              estimate: mTotalEl.textContent
+            },
+            createdAt: new Date().toISOString()
+          };
+          try {
+            localStorage.setItem('sdEcoLatestInquiry', JSON.stringify(inquiry));
+          } catch (_) {}
+          document.getElementById('mobile-confirmation-title').textContent = 'Inquiry Logged (' + inquiryId + ')';
+          form.hidden = true;
+          conf.hidden = false;
+          conf.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      }
+
+      const newInquiryBtn = document.getElementById('mobile-new-inquiry');
+      if (newInquiryBtn) newInquiryBtn.addEventListener('click', () => {
+        form.reset();
+        conf.hidden = true;
+        form.hidden = false;
+        document.getElementById('mobile-company-input').focus();
+      });
+
+      updateMobileCalc();
+    })();
+  </script>
+
+
+</body></html>

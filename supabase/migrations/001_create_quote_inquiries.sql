@@ -7,6 +7,7 @@ create table if not exists public.quote_inquiries (
   phone text not null,
   email text,
   skus jsonb not null default '[]'::jsonb,
+  estimated_total numeric(12,2),
   calculator jsonb not null default '{}'::jsonb,
   created_at timestamptz not null default now()
 );

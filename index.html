@@ -616,6 +616,7 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
             phone: document.getElementById('mobile-phone-input').value.trim(),
             email: document.getElementById('mobile-email-input').value.trim() || null,
             skus: Array.from(selected),
+            estimated_total: Number(mTotalEl.textContent.replace(/[₹,]/g, '')),
             calculator: {
               size: mSize,
               quantity: parseInt(mQtyInput.value, 10) || 1000,

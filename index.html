@@ -287,11 +287,15 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
               </div>
             </label>
 
-            <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+            <button id="mobile-submit-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
               <span class="font-label text-label-lg" data-design-text-token="label-lg">Request Wholesale Quote</span>
               <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
             </button>
           </form>
+
+          <p id="mobile-submit-error" hidden role="alert" class="rounded-md bg-light-error-container text-light-on-error-container p-gutter-sm font-body text-body-md">
+            Unable to submit the quote request. Please try again.
+          </p>
 
           <div id="mobile-confirmation" hidden class="rounded-lg bg-light-surface-container-low border border-light-secondary/40 p-gutter-md flex flex-col gap-gutter-sm">
             <div class="flex items-center gap-gutter-sm">
@@ -432,6 +436,8 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       const form = document.getElementById('mobile-lead-form');
       const conf = document.getElementById('mobile-confirmation');
       const addBtns = document.querySelectorAll('.m-add-sku-btn');
+      const submitError = document.getElementById('mobile-submit-error');
+      const submitBtn = document.getElementById('mobile-submit-btn');
 
       const RATES = {
         '12': { base: 7.50, mid: 6.90, bulk: 6.20, container: 5.80, minQty: 100, step: 100, packSize: 500, sku: '12-inch Plates' },
@@ -590,35 +596,63 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
       });
 
       if (form) {
-        form.addEventListener('submit', (e) => {
+        form.addEventListener('submit', async (e) => {
           e.preventDefault();
           if (!form.checkValidity()) {
             form.reportValidity();
             return;
           }
+          if (!window.SUPABASE_CONFIG) {
+            submitError.hidden = false;
+            submitError.textContent = 'Supabase is not configured. Please contact the website administrator.';
+            return;
+          }
           const inquiryId = 'SD-' + new Date().getFullYear() + '-' + String(Math.floor(1000 + Math.random() * 9000));
           const inquiry = {
-            id: inquiryId,
+            inquiry_id: inquiryId,
             company: document.getElementById('mobile-company-input').value.trim(),
-            buyerType: document.getElementById('mobile-buyer-type').value,
-            monthlyVolume: document.getElementById('mobile-monthly-volume').value,
+            buyer_type: document.getElementById('mobile-buyer-type').value,
+            monthly_volume: document.getElementById('mobile-monthly-volume').value,
             phone: document.getElementById('mobile-phone-input').value.trim(),
-            email: document.getElementById('mobile-email-input').value.trim(),
+            email: document.getElementById('mobile-email-input').value.trim() || null,
             skus: Array.from(selected),
             calculator: {
               size: mSize,
               quantity: parseInt(mQtyInput.value, 10) || 1000,
               estimate: mTotalEl.textContent
             },
-            createdAt: new Date().toISOString()
+            created_at: new Date().toISOString()
           };
+          submitError.hidden = true;
+          submitBtn.disabled = true;
+          submitBtn.setAttribute('aria-busy', 'true');
           try {
+            const response = await fetch(window.SUPABASE_CONFIG.projectUrl + '/rest/v1/quote_inquiries', {
+              method: 'POST',
+              headers: {
+                apikey: window.SUPABASE_CONFIG.anonKey,
+                Authorization: 'Bearer ' + window.SUPABASE_CONFIG.anonKey,
+                'Content-Type': 'application/json',
+                Prefer: 'return=minimal'
+              },
+              body: JSON.stringify(inquiry)
+            });
+            if (!response.ok) {
+              throw new Error('Supabase insert failed with status ' + response.status);
+            }
             localStorage.setItem('sdEcoLatestInquiry', JSON.stringify(inquiry));
-          } catch (_) {}
-          document.getElementById('mobile-confirmation-title').textContent = 'Inquiry Logged (' + inquiryId + ')';
-          form.hidden = true;
-          conf.hidden = false;
-          conf.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            document.getElementById('mobile-confirmation-title').textContent = 'Inquiry Logged (' + inquiryId + ')';
+            form.hidden = true;
+            conf.hidden = false;
+            conf.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+          } catch (error) {
+            console.error('Unable to submit quote inquiry:', error);
+            submitError.hidden = false;
+            submitError.textContent = 'Unable to submit the quote request. Please try again.';
+          } finally {
+            submitBtn.disabled = false;
+            submitBtn.removeAttribute('aria-busy');
+          }
         });
       }
 

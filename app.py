@@ -1,4 +1,5 @@
 from base64 import b64encode
+from json import dumps
 from pathlib import Path
 
 import streamlit as st
@@ -26,6 +27,19 @@ def embed_local_images(page_html: str) -> str:
     return page_html
 
 
+def embed_supabase_config(page_html: str) -> str:
+    config = {
+        "projectUrl": st.secrets["supabase"]["project_url"].rstrip("/"),
+        "anonKey": st.secrets["supabase"]["anon_key"],
+    }
+    script = (
+        "<script>window.SUPABASE_CONFIG="
+        + dumps(config, separators=(",", ":"))
+        + ";</script>"
+    )
+    return page_html.replace("</head>", script + "</head>", 1)
+
+
 st.set_page_config(
     page_title="SD Eco-Friendly Enterprise",
     page_icon="logo.jpg",
@@ -36,7 +50,9 @@ page_path = PROJECT_DIR / "index.html"
 if not page_path.is_file():
     raise FileNotFoundError(f"Missing website file: {page_path}")
 
-page_html = embed_local_images(page_path.read_text(encoding="utf-8"))
+page_html = page_path.read_text(encoding="utf-8")
+page_html = embed_local_images(page_html)
+page_html = embed_supabase_config(page_html)
 st.iframe(
     page_html,
     height=1900,
